@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.11.30
+## Updated on 2026.12.01
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Membership Inference Attack
@@ -44,6 +44,7 @@ layout: default
 |**2026-09-09**|**Subgroup Membership Inference Audits of Differentially Private Synthetic Text**|Yidan Sun et.al.|[2609.09848](http://arxiv.org/abs/2609.09848)|null|
 |**2026-09-08**|**Black-Box Membership Inference via Word-Level Probability Estimation**|Shengjie Niu et.al.|[2609.10611](http://arxiv.org/abs/2609.10611)|null|
 |**2026-09-08**|**Adaptive Diffusion Freezing: Privacy-preserving Diffusion Models Against Membership Inference Attacks**|Jialu Guo et.al.|[2609.10608](http://arxiv.org/abs/2609.10608)|null|
+|**2026-09-07**|**Stop using Conventional Metrics to Evaluate Membership Inference Attacks on LLMs: A Call for Holistic Benchmarks**|Clyde Baidoo et.al.|[2611.37966](http://arxiv.org/abs/2611.37966)|null|
 |**2026-09-07**|**CANAL: Channel-Aware Noise Allocation for Differentially Private Feature Distillation in Medical Image Segmentation**|Armaghan Butt et.al.|[2609.13271](http://arxiv.org/abs/2609.13271)|null|
 |**2026-09-02**|**Differentially private federated learning with Byzantine-robust aggregation: A cross-domain framework for secure model training in banking and healthcare systems**|Srikumar Nayak et.al.|[2609.03064](http://arxiv.org/abs/2609.03064)|null|
 |**2026-09-01**|**Hearing the Whispers: Black-Box Membership Inference Attacks on Finetuned TTS Models**|Kunlin Cai et.al.|[2609.01723](http://arxiv.org/abs/2609.01723)|null|
@@ -126,6 +127,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-29**|**ZKCache: Cache Side-Channel Attacks on Zero-Knowledge Machine Learning Systems**|Sen Deng et.al.|[2611.39602](http://arxiv.org/abs/2611.39602)|null|
+|**2026-11-28**|**BrainPhone: A Passive Side-Channel Attack for Speech and Identity Inference Using Consumer BCI Headsets**|Anuradha Mandal et.al.|[2611.38468](http://arxiv.org/abs/2611.38468)|null|
 |**2026-11-24**|**Power Side-Channel Evaluation using Multi-FPGA Systems**|Yaswanth Tavva et.al.|[2611.32652](http://arxiv.org/abs/2611.32652)|null|
 |**2026-11-20**|**Isonomy: Isolating Every Request from Timing Side Channels at Nearly Full-Sharing Throughput in Multi-Instance LLM Prefill**|Bowen Sun et.al.|[2611.27596](http://arxiv.org/abs/2611.27596)|null|
 |**2026-11-19**|**ToolPulse: Side-Channel Eavesdropping on Tool-Using LLM Agents**|Zihao Dan et.al.|[2611.25470](http://arxiv.org/abs/2611.25470)|null|
