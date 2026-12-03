@@ -2,13 +2,16 @@
 layout: default
 ---
 
-## Updated on 2026.12.02
+## Updated on 2026.12.03
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Membership Inference Attack
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-01**|**Benchmarking Membership Privacy Risks in Preference-Based LLM Post-Training**|Lorenzo Rossi et.al.|[2612.02551](http://arxiv.org/abs/2612.02551)|null|
+|**2026-12-01**|**Assessing Data Leakage Risk in Fine-Tuned LLMs via Membership Inference Attacks**|Mohamed-Jalal Baim et.al.|[2612.02536](http://arxiv.org/abs/2612.02536)|null|
+|**2026-12-01**|**Copied and Perturbed: A String-Based Likelihood-Ratio Membership Inference Attack on LLM In-Context Table Synthesis**|Joshua Ward et.al.|[2612.02259](http://arxiv.org/abs/2612.02259)|null|
 |**2026-11-25**|**Train-Only-Constrained LM for Synthetic Clinical Trajectories: Leak-Safe Calibration and Auditable Dynamics**|Yaser Kord et.al.|[2611.34258](http://arxiv.org/abs/2611.34258)|null|
 |**2026-11-20**|**Understanding Membership Inference Attacks on EEG Models**|Mehrdad Khodapanahandeh et.al.|[2611.28354](http://arxiv.org/abs/2611.28354)|null|
 |**2026-11-16**|**AudioTrace: File-Level Membership Detection for Audio Large Language Models**|Guangzhi Sun et.al.|[2611.21088](http://arxiv.org/abs/2611.21088)|null|
@@ -127,10 +130,10 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-02**|**BrainPhone: A Passive Side-Channel Attack for Speech and Identity Inference Using Consumer BCI Headsets**|Anuradha Mandal et.al.|[2611.38468](http://arxiv.org/abs/2611.38468)|null|
+|**2026-12-01**|**Isonomy: Isolating Every Request from Timing Side Channels at Nearly Full-Sharing Throughput in Multi-Instance LLM Prefill**|Bowen Sun et.al.|[2611.27596](http://arxiv.org/abs/2611.27596)|null|
 |**2026-11-29**|**ZKCache: Cache Side-Channel Attacks on Zero-Knowledge Machine Learning Systems**|Sen Deng et.al.|[2611.39602](http://arxiv.org/abs/2611.39602)|null|
-|**2026-11-28**|**BrainPhone: A Passive Side-Channel Attack for Speech and Identity Inference Using Consumer BCI Headsets**|Anuradha Mandal et.al.|[2611.38468](http://arxiv.org/abs/2611.38468)|null|
 |**2026-11-24**|**Power Side-Channel Evaluation using Multi-FPGA Systems**|Yaswanth Tavva et.al.|[2611.32652](http://arxiv.org/abs/2611.32652)|null|
-|**2026-11-20**|**Isonomy: Isolating Every Request from Timing Side Channels at Nearly Full-Sharing Throughput in Multi-Instance LLM Prefill**|Bowen Sun et.al.|[2611.27596](http://arxiv.org/abs/2611.27596)|null|
 |**2026-11-19**|**ToolPulse: Side-Channel Eavesdropping on Tool-Using LLM Agents**|Zihao Dan et.al.|[2611.25470](http://arxiv.org/abs/2611.25470)|null|
 |**2026-11-16**|**GAZEleak: Passcode Inference Against Eye-tracking XR Devices Through External Observation**|Hwanjo Heo et.al.|[2609.35040](http://arxiv.org/abs/2609.35040)|null|
 |**2026-11-13**|**Inferring Sensitive Events in Multi-Mode Cyber-Physical Systems via Scheduling Side Channels**|Yifan Cai et.al.|[2611.17761](http://arxiv.org/abs/2611.17761)|null|
