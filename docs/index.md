@@ -2,13 +2,15 @@
 layout: default
 ---
 
-## Updated on 2026.12.07
+## Updated on 2026.12.08
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Membership Inference Attack
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-07**|**Does LLM Unlearning Really Forget? Auditing Membership via Relative Rank Comparison**|Shuai Liu et.al.|[2612.10811](http://arxiv.org/abs/2612.10811)|null|
+|**2026-12-04**|**PANAME: An Open-Source Library for Evaluating the Privacy of AI Models**|Raphaël Couronné et.al.|[2612.07943](http://arxiv.org/abs/2612.07943)|null|
 |**2026-12-03**|**Enhanced Two-Phase Membership Inference Attacks on Large Language Models**|Ahmad Mohammadi et.al.|[2612.05728](http://arxiv.org/abs/2612.05728)|null|
 |**2026-12-01**|**Benchmarking Membership Privacy Risks in Preference-Based LLM Post-Training**|Lorenzo Rossi et.al.|[2612.02551](http://arxiv.org/abs/2612.02551)|null|
 |**2026-12-01**|**Assessing Data Leakage Risk in Fine-Tuned LLMs via Membership Inference Attacks**|Mohamed-Jalal Baim et.al.|[2612.02536](http://arxiv.org/abs/2612.02536)|null|
@@ -131,6 +133,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-07**|**The Price of Hiding the Route: Lower Bounds and Mechanisms for Routing Privacy in Mixture-of-Experts Inference**|Zhongjiang Yao et.al.|[2612.10721](http://arxiv.org/abs/2612.10721)|null|
 |**2026-12-02**|**BrainPhone: A Passive Side-Channel Attack for Speech and Identity Inference Using Consumer BCI Headsets**|Anuradha Mandal et.al.|[2611.38468](http://arxiv.org/abs/2611.38468)|null|
 |**2026-12-01**|**Isonomy: Isolating Every Request from Timing Side Channels at Nearly Full-Sharing Throughput in Multi-Instance LLM Prefill**|Bowen Sun et.al.|[2611.27596](http://arxiv.org/abs/2611.27596)|null|
 |**2026-11-29**|**ZKCache: Cache Side-Channel Attacks on Zero-Knowledge Machine Learning Systems**|Sen Deng et.al.|[2611.39602](http://arxiv.org/abs/2611.39602)|null|

@@ -1,4 +1,4 @@
-## Updated on 2026.12.07
+## Updated on 2026.12.08
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -13,6 +13,8 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-07**|**Does LLM Unlearning Really Forget? Auditing Membership via Relative Rank Comparison**|Shuai Liu et.al.|[2612.10811](http://arxiv.org/abs/2612.10811)|null|
+|**2026-12-04**|**PANAME: An Open-Source Library for Evaluating the Privacy of AI Models**|Raphaël Couronné et.al.|[2612.07943](http://arxiv.org/abs/2612.07943)|null|
 |**2026-12-03**|**Enhanced Two-Phase Membership Inference Attacks on Large Language Models**|Ahmad Mohammadi et.al.|[2612.05728](http://arxiv.org/abs/2612.05728)|null|
 |**2026-12-01**|**Benchmarking Membership Privacy Risks in Preference-Based LLM Post-Training**|Lorenzo Rossi et.al.|[2612.02551](http://arxiv.org/abs/2612.02551)|null|
 |**2026-12-01**|**Assessing Data Leakage Risk in Fine-Tuned LLMs via Membership Inference Attacks**|Mohamed-Jalal Baim et.al.|[2612.02536](http://arxiv.org/abs/2612.02536)|null|
@@ -131,12 +133,13 @@
 |**2026-04-01**|**SERSEM: Selective Entropy-Weighted Scoring for Membership Inference in Code Language Models**|Kıvanç Kuzey Dikici et.al.|[2604.01147](http://arxiv.org/abs/2604.01147)|null|
 |**2026-04-01**|**AutoMIA: Improved Baselines for Membership Inference Attack via Agentic Self-Exploration**|Ruhao Liu et.al.|[2604.01014](http://arxiv.org/abs/2604.01014)|null|
 
-<p align=right>(<a href=#updated-on-20261207>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261208>back to top</a>)</p>
 
 ## Side-Channel Attack
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-07**|**The Price of Hiding the Route: Lower Bounds and Mechanisms for Routing Privacy in Mixture-of-Experts Inference**|Zhongjiang Yao et.al.|[2612.10721](http://arxiv.org/abs/2612.10721)|null|
 |**2026-12-02**|**BrainPhone: A Passive Side-Channel Attack for Speech and Identity Inference Using Consumer BCI Headsets**|Anuradha Mandal et.al.|[2611.38468](http://arxiv.org/abs/2611.38468)|null|
 |**2026-12-01**|**Isonomy: Isolating Every Request from Timing Side Channels at Nearly Full-Sharing Throughput in Multi-Instance LLM Prefill**|Bowen Sun et.al.|[2611.27596](http://arxiv.org/abs/2611.27596)|null|
 |**2026-11-29**|**ZKCache: Cache Side-Channel Attacks on Zero-Knowledge Machine Learning Systems**|Sen Deng et.al.|[2611.39602](http://arxiv.org/abs/2611.39602)|null|
@@ -248,7 +251,7 @@
 |**2025-12-19**|**PermuteV: A Performant Side-channel-Resistant RISC-V Core Securing Edge AI Inference**|Nuntipat Narkthong et.al.|[2512.18132](http://arxiv.org/abs/2512.18132)|null|
 |**2025-12-11**|**Digital Coherent-State QRNG Using System-Jitter Entropy via Random Permutation**|Randy Kuang et.al.|[2512.11107](http://arxiv.org/abs/2512.11107)|null|
 
-<p align=right>(<a href=#updated-on-20261207>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261208>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
