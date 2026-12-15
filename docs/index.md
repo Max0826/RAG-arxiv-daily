@@ -2,13 +2,14 @@
 layout: default
 ---
 
-## Updated on 2026.12.14
+## Updated on 2026.12.15
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Membership Inference Attack
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-13**|**Auditing Membership-Inference Claims for Geometry-Shaped Encoders**|Shilin Zhang et.al.|[2612.20319](http://arxiv.org/abs/2612.20319)|null|
 |**2026-12-07**|**Does LLM Unlearning Really Forget? Auditing Membership via Relative Rank Comparison**|Shuai Liu et.al.|[2612.10811](http://arxiv.org/abs/2612.10811)|null|
 |**2026-12-04**|**PANAME: An Open-Source Library for Evaluating the Privacy of AI Models**|Raphaël Couronné et.al.|[2612.07943](http://arxiv.org/abs/2612.07943)|null|
 |**2026-12-03**|**Enhanced Two-Phase Membership Inference Attacks on Large Language Models**|Ahmad Mohammadi et.al.|[2612.05728](http://arxiv.org/abs/2612.05728)|null|
@@ -133,6 +134,9 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-14**|**GPUScope: High-Frequency GPU Side Channels in the Browser via Command Queue Contention**|Tobias Wienand et.al.|[2612.21982](http://arxiv.org/abs/2612.21982)|null|
+|**2026-12-14**|**Towards Automated Algebraic Side-Channel Analysis of Sequential Circuits**|Shakil Ahmed et.al.|[2612.21510](http://arxiv.org/abs/2612.21510)|null|
+|**2026-12-12**|**MagWhisper3D: A Magnetic Covert Channel for Design File Leakage in 3D Printers**|Seyed Ali Ghazi Asgar et.al.|[2612.19781](http://arxiv.org/abs/2612.19781)|null|
 |**2026-12-07**|**The Price of Hiding the Route: Lower Bounds and Mechanisms for Routing Privacy in Mixture-of-Experts Inference**|Zhongjiang Yao et.al.|[2612.10721](http://arxiv.org/abs/2612.10721)|null|
 |**2026-12-02**|**BrainPhone: A Passive Side-Channel Attack for Speech and Identity Inference Using Consumer BCI Headsets**|Anuradha Mandal et.al.|[2611.38468](http://arxiv.org/abs/2611.38468)|null|
 |**2026-12-01**|**Isonomy: Isolating Every Request from Timing Side Channels at Nearly Full-Sharing Throughput in Multi-Instance LLM Prefill**|Bowen Sun et.al.|[2611.27596](http://arxiv.org/abs/2611.27596)|null|
