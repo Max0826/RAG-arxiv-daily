@@ -2,13 +2,14 @@
 layout: default
 ---
 
-## Updated on 2026.12.23
+## Updated on 2026.12.24
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Membership Inference Attack
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-23**|**With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay**|Mattia Tamiazzo et.al.|[2612.39364](http://arxiv.org/abs/2612.39364)|null|
 |**2026-12-19**|**SERSEM++: Block-Aware Membership Inference in Code Language Models**|Erkam Uysal et.al.|[2612.32520](http://arxiv.org/abs/2612.32520)|null|
 |**2026-12-18**|**FedQuota: Budgeted Private Selective Voting for Heterogeneous Federated Distillation**|Daniel Commey et.al.|[2612.30132](http://arxiv.org/abs/2612.30132)|null|
 |**2026-12-18**|**PANAME: An Open-Source Library for Evaluating the Privacy of AI Models**|Raphaël Couronné et.al.|[2612.07943](http://arxiv.org/abs/2612.07943)|null|
@@ -136,6 +137,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-23**|**CMACS: Concrete Microarchitecture-Aware Cache Side-Channel Analysis Framework**|Dao Xian Ding et.al.|[2612.38109](http://arxiv.org/abs/2612.38109)|null|
+|**2026-12-22**|**From Detection to Fixing: A Root-Cause-Driven Agentic Repair Framework for RTL Power Side-Channel Leakage**|Yingjie Xia et.al.|[2612.37414](http://arxiv.org/abs/2612.37414)|null|
 |**2026-12-14**|**GPUScope: High-Frequency GPU Side Channels in the Browser via Command Queue Contention**|Tobias Wienand et.al.|[2612.21982](http://arxiv.org/abs/2612.21982)|null|
 |**2026-12-14**|**Towards Automated Algebraic Side-Channel Analysis of Sequential Circuits**|Shakil Ahmed et.al.|[2612.21510](http://arxiv.org/abs/2612.21510)|null|
 |**2026-12-12**|**MagWhisper3D: A Magnetic Covert Channel for Design File Leakage in 3D Printers**|Seyed Ali Ghazi Asgar et.al.|[2612.19781](http://arxiv.org/abs/2612.19781)|null|
