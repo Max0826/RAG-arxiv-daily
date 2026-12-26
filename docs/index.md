@@ -2,14 +2,14 @@
 layout: default
 ---
 
-## Updated on 2026.12.25
+## Updated on 2026.12.26
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Membership Inference Attack
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-23**|**With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay**|Mattia Tamiazzo et.al.|[2612.39364](http://arxiv.org/abs/2612.39364)|null|
+|**2026-12-24**|**With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay**|Mattia Tamiazzo et.al.|[2612.39364](http://arxiv.org/abs/2612.39364)|null|
 |**2026-12-19**|**SERSEM++: Block-Aware Membership Inference in Code Language Models**|Erkam Uysal et.al.|[2612.32520](http://arxiv.org/abs/2612.32520)|null|
 |**2026-12-18**|**FedQuota: Budgeted Private Selective Voting for Heterogeneous Federated Distillation**|Daniel Commey et.al.|[2612.30132](http://arxiv.org/abs/2612.30132)|null|
 |**2026-12-18**|**PANAME: An Open-Source Library for Evaluating the Privacy of AI Models**|Raphaël Couronné et.al.|[2612.07943](http://arxiv.org/abs/2612.07943)|null|
