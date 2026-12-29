@@ -2,13 +2,16 @@
 layout: default
 ---
 
-## Updated on 2026.12.28
+## Updated on 2026.12.29
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Membership Inference Attack
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-26**|**Membership Inference Attack on Private Evolution**|Daniil Filienko et.al.|[2610.30514](http://arxiv.org/abs/2610.30514)|null|
+|**2026-12-25**|**What the Explanation Gives Away: Measuring Disclosure in Alert-Attached Attributions for IoT Intrusion Detection**|Abdurrahman Tolay et.al.|[2612.41728](http://arxiv.org/abs/2612.41728)|null|
+|**2026-12-24**|**Shared DP Noise Inflates Shadow-Model Privacy Audits of Differentially Private LLM Adaptations**|Mohammad Shahab Uddin et.al.|[2612.41523](http://arxiv.org/abs/2612.41523)|null|
 |**2026-12-24**|**With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay**|Mattia Tamiazzo et.al.|[2612.39364](http://arxiv.org/abs/2612.39364)|null|
 |**2026-12-19**|**SERSEM++: Block-Aware Membership Inference in Code Language Models**|Erkam Uysal et.al.|[2612.32520](http://arxiv.org/abs/2612.32520)|null|
 |**2026-12-18**|**FedQuota: Budgeted Private Selective Voting for Heterogeneous Federated Distillation**|Daniel Commey et.al.|[2612.30132](http://arxiv.org/abs/2612.30132)|null|
@@ -33,7 +36,6 @@ layout: default
 |**2026-10-27**|**Revisiting Privacy Risks in Quantized Deep Neural Networks**|Jie Fu et.al.|[2610.37488](http://arxiv.org/abs/2610.37488)|null|
 |**2026-10-27**|**A Simple Presentation of Robust Membership Inference Attacks**|Renaud Gaucher et.al.|[2610.36458](http://arxiv.org/abs/2610.36458)|null|
 |**2026-10-22**|**OP-Print: Tracing Membership Imprints in On-Policy Self-Distillation**|Qi Li et.al.|[2610.31616](http://arxiv.org/abs/2610.31616)|null|
-|**2026-10-21**|**Membership Inference Attack on Private Evolution**|Daniil Filienko et.al.|[2610.30514](http://arxiv.org/abs/2610.30514)|null|
 |**2026-10-21**|**Automated screening of privacy risks in medical AI**|Konstantinos Vrettos et.al.|[2610.30229](http://arxiv.org/abs/2610.30229)|null|
 |**2026-10-19**|**Reliable Estimation of Differential Privacy under Selection Bias**|Valentin Dorseuil et.al.|[2610.27021](http://arxiv.org/abs/2610.27021)|null|
 |**2026-10-12**|**COMPASS: Membership Inference Attack Against Vision Large Language Models via Adaptive Noise Calibration**|Damien Lo et.al.|[2610.17332](http://arxiv.org/abs/2610.17332)|null|
@@ -137,6 +139,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-25**|**The Ear of Dionysius: A Timing Side Channel Between AI Agents That Share a Mixture-of-Experts Model**|Fatih Bulut et.al.|[2612.41835](http://arxiv.org/abs/2612.41835)|null|
 |**2026-12-23**|**CMACS: Concrete Microarchitecture-Aware Cache Side-Channel Analysis Framework**|Dao Xian Ding et.al.|[2612.38109](http://arxiv.org/abs/2612.38109)|null|
 |**2026-12-22**|**From Detection to Fixing: A Root-Cause-Driven Agentic Repair Framework for RTL Power Side-Channel Leakage**|Yingjie Xia et.al.|[2612.37414](http://arxiv.org/abs/2612.37414)|null|
 |**2026-12-14**|**GPUScope: High-Frequency GPU Side Channels in the Browser via Command Queue Contention**|Tobias Wienand et.al.|[2612.21982](http://arxiv.org/abs/2612.21982)|null|
