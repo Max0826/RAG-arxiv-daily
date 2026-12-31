@@ -2,13 +2,14 @@
 layout: default
 ---
 
-## Updated on 2026.12.30
+## Updated on 2026.12.31
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Membership Inference Attack
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**SAGE: Schema-Aware Generation of Differentially Private Synthetic Tabular Data with Small Language Models**|Antonio Pelusi et.al.|[2612.48084](http://arxiv.org/abs/2612.48084)|null|
 |**2026-12-26**|**Membership Inference Attack on Private Evolution**|Daniil Filienko et.al.|[2610.30514](http://arxiv.org/abs/2610.30514)|null|
 |**2026-12-25**|**What the Explanation Gives Away: Measuring Disclosure in Alert-Attached Attributions for IoT Intrusion Detection**|Abdurrahman Tolay et.al.|[2612.41728](http://arxiv.org/abs/2612.41728)|null|
 |**2026-12-24**|**Shared DP Noise Inflates Shadow-Model Privacy Audits of Differentially Private LLM Adaptations**|Mohammad Shahab Uddin et.al.|[2612.41523](http://arxiv.org/abs/2612.41523)|null|
@@ -139,7 +140,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-25**|**The Ear of Dionysius: A Timing Side Channel Between AI Agents That Share a Mixture-of-Experts Model**|Fatih Bulut et.al.|[2612.41835](http://arxiv.org/abs/2612.41835)|null|
+|**2026-12-29**|**The Ear of Dionysius: A Timing Side Channel Between AI Agents That Share a Mixture-of-Experts Model**|Fatih Bulut et.al.|[2612.41835](http://arxiv.org/abs/2612.41835)|null|
 |**2026-12-23**|**CMACS: Concrete Microarchitecture-Aware Cache Side-Channel Analysis Framework**|Dao Xian Ding et.al.|[2612.38109](http://arxiv.org/abs/2612.38109)|null|
 |**2026-12-22**|**From Detection to Fixing: A Root-Cause-Driven Agentic Repair Framework for RTL Power Side-Channel Leakage**|Yingjie Xia et.al.|[2612.37414](http://arxiv.org/abs/2612.37414)|null|
 |**2026-12-14**|**GPUScope: High-Frequency GPU Side Channels in the Browser via Command Queue Contention**|Tobias Wienand et.al.|[2612.21982](http://arxiv.org/abs/2612.21982)|null|

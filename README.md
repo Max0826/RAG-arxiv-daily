@@ -1,4 +1,4 @@
-## Updated on 2026.12.30
+## Updated on 2026.12.31
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -13,6 +13,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-30**|**SAGE: Schema-Aware Generation of Differentially Private Synthetic Tabular Data with Small Language Models**|Antonio Pelusi et.al.|[2612.48084](http://arxiv.org/abs/2612.48084)|null|
 |**2026-12-26**|**Membership Inference Attack on Private Evolution**|Daniil Filienko et.al.|[2610.30514](http://arxiv.org/abs/2610.30514)|null|
 |**2026-12-25**|**What the Explanation Gives Away: Measuring Disclosure in Alert-Attached Attributions for IoT Intrusion Detection**|Abdurrahman Tolay et.al.|[2612.41728](http://arxiv.org/abs/2612.41728)|null|
 |**2026-12-24**|**Shared DP Noise Inflates Shadow-Model Privacy Audits of Differentially Private LLM Adaptations**|Mohammad Shahab Uddin et.al.|[2612.41523](http://arxiv.org/abs/2612.41523)|null|
@@ -139,13 +140,13 @@
 |**2026-04-01**|**SERSEM: Selective Entropy-Weighted Scoring for Membership Inference in Code Language Models**|Kıvanç Kuzey Dikici et.al.|[2604.01147](http://arxiv.org/abs/2604.01147)|null|
 |**2026-04-01**|**AutoMIA: Improved Baselines for Membership Inference Attack via Agentic Self-Exploration**|Ruhao Liu et.al.|[2604.01014](http://arxiv.org/abs/2604.01014)|null|
 
-<p align=right>(<a href=#updated-on-20261230>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
 
 ## Side-Channel Attack
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
-|**2026-12-25**|**The Ear of Dionysius: A Timing Side Channel Between AI Agents That Share a Mixture-of-Experts Model**|Fatih Bulut et.al.|[2612.41835](http://arxiv.org/abs/2612.41835)|null|
+|**2026-12-29**|**The Ear of Dionysius: A Timing Side Channel Between AI Agents That Share a Mixture-of-Experts Model**|Fatih Bulut et.al.|[2612.41835](http://arxiv.org/abs/2612.41835)|null|
 |**2026-12-23**|**CMACS: Concrete Microarchitecture-Aware Cache Side-Channel Analysis Framework**|Dao Xian Ding et.al.|[2612.38109](http://arxiv.org/abs/2612.38109)|null|
 |**2026-12-22**|**From Detection to Fixing: A Root-Cause-Driven Agentic Repair Framework for RTL Power Side-Channel Leakage**|Yingjie Xia et.al.|[2612.37414](http://arxiv.org/abs/2612.37414)|null|
 |**2026-12-14**|**GPUScope: High-Frequency GPU Side Channels in the Browser via Command Queue Contention**|Tobias Wienand et.al.|[2612.21982](http://arxiv.org/abs/2612.21982)|null|
@@ -263,7 +264,7 @@
 |**2025-12-19**|**PermuteV: A Performant Side-channel-Resistant RISC-V Core Securing Edge AI Inference**|Nuntipat Narkthong et.al.|[2512.18132](http://arxiv.org/abs/2512.18132)|null|
 |**2025-12-11**|**Digital Coherent-State QRNG Using System-Jitter Entropy via Random Permutation**|Randy Kuang et.al.|[2512.11107](http://arxiv.org/abs/2512.11107)|null|
 
-<p align=right>(<a href=#updated-on-20261230>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
