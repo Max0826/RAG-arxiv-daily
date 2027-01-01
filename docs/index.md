@@ -2,13 +2,14 @@
 layout: default
 ---
 
-## Updated on 2026.12.31
+## Updated on 2027.01.01
 > Usage instructions: [here](./docs/README.md#usage)
 
 ## Membership Inference Attack
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**RAGossip: Inferring Document Membership in RAG through Target Fact Recovery**|Zixuan Zhang et.al.|[2612.50902](http://arxiv.org/abs/2612.50902)|null|
 |**2026-12-30**|**SAGE: Schema-Aware Generation of Differentially Private Synthetic Tabular Data with Small Language Models**|Antonio Pelusi et.al.|[2612.48084](http://arxiv.org/abs/2612.48084)|null|
 |**2026-12-26**|**Membership Inference Attack on Private Evolution**|Daniil Filienko et.al.|[2610.30514](http://arxiv.org/abs/2610.30514)|null|
 |**2026-12-25**|**What the Explanation Gives Away: Measuring Disclosure in Alert-Attached Attributions for IoT Intrusion Detection**|Abdurrahman Tolay et.al.|[2612.41728](http://arxiv.org/abs/2612.41728)|null|
